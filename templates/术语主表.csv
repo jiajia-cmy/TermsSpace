@@ -1,0 +1,4 @@
+术语ID,中文名,英文名,缩写,别名旧称,禁用写法,领域产品线,术语类型,定义,使用规则,示例句,来源,负责人,状态,版本,生效日期,复审日期,最后更新人,最后更新时间
+TERM-0001,对象存储,Object Storage,OSS,对象存储服务,对象储存,存储,产品名,面向非结构化数据的分布式存储服务，通过 RESTful API 访问,"对外文档统一用「对象存储」，英文首字母大写；不写成对象储存",文档必须通过对象存储访问数据。 / Documents must access data through Object Storage.,产品手册 v5.0,文档工程师,已发布,v1.0,2026-01-01,2026-07-01,文档工程师,2026-01-01 09:00
+TERM-0002,数据管理平台,Data Management Platform,DMP,数据管理软件,数据管理程式,IDM,产品名,面向工业检测数据采集、存储与管理的软件平台,"统一用「数据管理平台」，缩写 DMP 首次出现时括注英文全称","数据管理平台支持 AOI 与 AVI 设备接入。 / The Data Management Platform supports AOI and AVI device access.",IDM 产品白皮书,文档工程师,已发布,v1.0,2026-01-01,2026-07-01,文档工程师,2026-01-01 09:00
+TERM-0003,自动光学检测,Automated Optical Inspection,AOI,光学检测,自动光学检测仪,IDM,技术缩略语,利用光学成像与算法检测产品缺陷的自动化检测技术,"中文文档首次出现写「自动光学检测（AOI）」，之后可用 AOI；英文文档首字母大写","AOI 适用于 PCB 表面缺陷检测。 / AOI is used for PCB surface defect inspection.",行业标准,文档工程师,已发布,v1.0,2026-01-01,2026-07-01,文档工程师,2026-01-01 09:00
