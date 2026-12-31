@@ -4,14 +4,14 @@
 
 ## 0. 本次实际操作结果
 
-- 远端仓库：`https://github.com/jiajia-cmy/-`
+- 远端仓库：`https://github.com/jiajia-cmy/TermsSpace`
 - 远端默认分支：`main`
 - 本地分支：`main`（已跟踪 `origin/main`）
 - 已推送提交：`7c8d3b0`（合并了远端初始化的 `43d34bd` 和本地初始化的 `be56e3a`）
 - 远端文件：`AGENTS.md`、`README.md`
 
-> 注意：GitHub 上实际存在的仓库名是 `-`，不是中文名“术语库流程搭建”。
-> 如需改成中文仓库名，见第 2.1 节；改名后要同步更新本地 `origin` 地址。
+> 注意：远端仓库名已从 `-` 改名为 `TermsSpace`。
+> 如需再次修改仓库名，见第 2.1 节；改名后要同步更新本地 `origin` 地址。
 
 ## 1. 先检查本地状态
 
@@ -78,14 +78,14 @@ git remote set-url origin https://github.com/jiajia-cmy/<新仓库名>.git
 在本地仓库根目录执行：
 
 ```powershell
-git remote add origin https://github.com/jiajia-cmy/-.git
+git remote add origin https://github.com/jiajia-cmy/TermsSpace.git
 git remote -v
 ```
 
 如果已经存在 `origin`，改用：
 
 ```powershell
-git remote set-url origin https://github.com/jiajia-cmy/-.git
+git remote set-url origin https://github.com/jiajia-cmy/TermsSpace.git
 ```
 
 ## 4. 处理分支名与远端已有提交
@@ -165,7 +165,7 @@ git ls-remote origin
 
 网页验证：
 
-1. 打开 `https://github.com/jiajia-cmy/-`。
+1. 打开 `https://github.com/jiajia-cmy/TermsSpace`。
 2. 确认分支为 `main`。
 3. 确认文件列表里有 `AGENTS.md` 和 `README.md`。
 
